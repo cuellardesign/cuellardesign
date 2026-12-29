@@ -26,4 +26,12 @@ Ask Claude Code for a blue button and you may also get a smaller title. [**OnlyT
 
 <br>
 
+<a href="https://github.com/cuellardesign/matchday-skill"><img src="img/matchday.webp" width="100%" alt="Matchday. Teach Claude to art-direct a football poster. Eight finished posters take turns at the front, no two alike"></a>
+
+[**Matchday**](https://github.com/cuellardesign/matchday-skill) is a Claude Code skill that teaches Claude how I make football posters: photo first, three directions, real light, and never the same poster twice. The guide is in Spanish. Free and open source.
+
+<sub>Photo posters under CC BY-SA 4.0. [Photographers, licenses and trademarks](https://github.com/cuellardesign/matchday-skill/blob/main/CREDITOS.md)</sub>
+
+<br>
+
 <p><a href="https://portfolio.cuellardesign.es/trabajos/webs/"><img src="img/webs.webp" width="50%" alt="Websites"></a><a href="https://portfolio.cuellardesign.es/trabajos/espana-2026/"><img src="img/espana.webp" width="50%" alt="España 2026, football posters"></a><a href="https://portfolio.cuellardesign.es/trabajos/cuervo-deportivo/"><img src="img/cuervo.webp" width="50%" alt="Cuervo Deportivo, football club posters"></a><a href="https://portfolio.cuellardesign.es/trabajos/adrian-perez/"><img src="img/adrian.webp" width="50%" alt="Adrián Pérez, matchday posters"></a></p>
