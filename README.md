@@ -26,6 +26,12 @@ Ask Claude Code for a blue button and you may also get a smaller title. [**OnlyT
 
 <br>
 
+<a href="https://github.com/cuellardesign/notbyhand"><img src="img/notbyhand.webp" width="100%" alt="NotByHand. What makes a website look made with AI. A red pencil circles three signs on a website while the figure climbs to 96%"></a>
+
+[**NotByHand**](https://github.com/cuellardesign/notbyhand) goes through a website looking for the habits AI repeats, circles them on the page and tells you how to fix each one. In English and Spanish. Free and open source, for Windows.
+
+<br>
+
 <a href="https://github.com/cuellardesign/matchday-skill"><img src="img/matchday.webp" width="100%" alt="Matchday. Teach Claude to art-direct a football poster. Eight finished posters take turns at the front, no two alike"></a>
 
 [**Matchday**](https://github.com/cuellardesign/matchday-skill) is a Claude Code skill that teaches Claude how I make football posters: photo first, three directions, real light, and never the same poster twice. The guide is in Spanish. Free and open source.
