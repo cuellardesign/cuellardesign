@@ -12,4 +12,12 @@ Ask Claude Code for a blue button and you may also get a smaller title. [**OnlyT
 
 <br>
 
+<a href="https://github.com/cuellardesign/cartel-vivo"><img src="img/cartel-vivo.webp" width="100%" alt="Cartel vivo. Your football poster, filmed in one take. The camera dives through the O of PORRO, lands on the player's face and pulls back until the whole poster is in view"></a>
+
+[**Cartel vivo**](https://github.com/cuellardesign/cartel-vivo) turns the Photoshop file of a football poster into an 8-second video. The camera dives through a letter of the player's name and pulls back until your poster is whole. Free and open source, for Windows.
+
+<sub>Player photos by Bryan Berlin / WikiPortraits. [Credits and license](https://github.com/cuellardesign/cartel-vivo/blob/main/CREDITOS.md)</sub>
+
+<br>
+
 <p><a href="https://portfolio.cuellardesign.es/trabajos/webs/"><img src="img/webs.webp" width="50%" alt="Websites"></a><a href="https://portfolio.cuellardesign.es/trabajos/espana-2026/"><img src="img/espana.webp" width="50%" alt="España 2026, football posters"></a><a href="https://portfolio.cuellardesign.es/trabajos/cuervo-deportivo/"><img src="img/cuervo.webp" width="50%" alt="Cuervo Deportivo, football club posters"></a><a href="https://portfolio.cuellardesign.es/trabajos/adrian-perez/"><img src="img/adrian.webp" width="50%" alt="Adrián Pérez, matchday posters"></a></p>
