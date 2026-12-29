@@ -34,6 +34,8 @@ Ask Claude Code for a blue button and you may also get a smaller title. [**OnlyT
 
 <br>
 
+<a href="https://github.com/cuellardesign/arbitro"><img src="img/arbitro.webp" width="100%" alt="Árbitro. A football referee for Claude Code. A metal whistle on wet grass at night, under the stadium lights"></a>
+
 [**Árbitro**](https://github.com/cuellardesign/arbitro) adds football sounds to Claude Code: a whistle when it needs you, VAR when the tests fail and a goal when it finishes. Nothing on screen, you only hear it. Free and open source, tested on Windows.
 
 <br>
