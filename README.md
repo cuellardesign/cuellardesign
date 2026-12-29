@@ -20,4 +20,10 @@ Ask Claude Code for a blue button and you may also get a smaller title. [**OnlyT
 
 <br>
 
+<a href="https://github.com/cuellardesign/website-auditor"><img src="img/auditor.webp" width="100%" alt="Website Auditor. Your website, graded. Nobody gets a 10. Seven columns rise to their grades and reveal the website behind them"></a>
+
+[**Website Auditor**](https://github.com/cuellardesign/website-auditor) opens a business website on a desktop and on a phone, grades it in seven areas and shows you what's wrong and how to fix it. The app is in Spanish. Free and open source, for Windows.
+
+<br>
+
 <p><a href="https://portfolio.cuellardesign.es/trabajos/webs/"><img src="img/webs.webp" width="50%" alt="Websites"></a><a href="https://portfolio.cuellardesign.es/trabajos/espana-2026/"><img src="img/espana.webp" width="50%" alt="España 2026, football posters"></a><a href="https://portfolio.cuellardesign.es/trabajos/cuervo-deportivo/"><img src="img/cuervo.webp" width="50%" alt="Cuervo Deportivo, football club posters"></a><a href="https://portfolio.cuellardesign.es/trabajos/adrian-perez/"><img src="img/adrian.webp" width="50%" alt="Adrián Pérez, matchday posters"></a></p>
