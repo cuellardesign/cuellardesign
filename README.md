@@ -12,6 +12,14 @@ Ask Claude Code for a blue button and you may also get a smaller title. [**OnlyT
 
 <br>
 
+<a href="https://cuellardesign.github.io/dotmatrix/"><img src="img/dotmatrix.webp" width="100%" alt="Dotmatrix. A Game Boy you can rewind. An orange handheld plays a game; the R key goes down and the game runs backwards"></a>
+
+[**Dotmatrix**](https://github.com/cuellardesign/dotmatrix) is a Game Boy emulator written from scratch in Rust. [Play it in your browser](https://cuellardesign.github.io/dotmatrix/), hold R to rewind, or open it up and watch its memory light up as you play. The interface is in Spanish. Free and open source.
+
+<sub>Game shown: [Tobu Tobu Girl](https://tangramgames.itch.io/tobutobugirl) by Tangram Games, graphics under CC BY 4.0.</sub>
+
+<br>
+
 <a href="https://github.com/cuellardesign/cartel-vivo"><img src="img/cartel-vivo.webp" width="100%" alt="Cartel vivo. Your football poster, filmed in one take. The camera dives through the O of PORRO, lands on the player's face and pulls back until the whole poster is in view"></a>
 
 [**Cartel vivo**](https://github.com/cuellardesign/cartel-vivo) turns the Photoshop file of a football poster into an 8-second video. The camera dives through a letter of the player's name and pulls back until your poster is whole. Free and open source, for Windows.
